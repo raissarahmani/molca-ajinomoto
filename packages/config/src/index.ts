@@ -1,1 +1,2 @@
-export * from './lib/config.js';
+export { default as env } from "./lib/env.js";
+export * from "./lib/env.js";

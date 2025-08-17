@@ -1,10 +1,34 @@
 {
   "extends": "./tsconfig.base.json",
   "compileOnSave": false,
-  "files": [],
   "references": [
     {
       "path": "./packages/config"
+    },
+    {
+      "path": "./packages/redis"
+    },
+    {
+      "path": "./packages/drizzle"
+    },
+    {
+      "path": "./packages/schema"
+    },
+    {
+      "path": "./packages/cassandra"
+    },
+    {
+      "path": "./packages/event"
+    },
+    {
+      "path": "./packages/oee"
+    },
+    {
+      "path": "./packages/queue"
+    },
+    {
+      "path": "./packages/util"
     }
-  ]
+  ],
+  "files": []
 }

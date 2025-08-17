@@ -1,0 +1,54 @@
+{
+  "name": "@ajinomoto/schema",
+  "type": "module",
+  "version": "0.0.1",
+  "private": true,
+  "exports": {
+    "./package.json": "./package.json",
+    ".": {
+      "development": "./src/index.ts",
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js",
+      "default": "./dist/index.js"
+    }
+  },
+  "main": "./dist/index.js",
+  "module": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "scripts": {
+    "db:dev:generate": "NODE_OPTIONS=\"--import tsx\" drizzle-kit generate --config drizzle-dev.config.ts",
+    "db:dev:migrate": "NODE_OPTIONS=\"--import tsx\" drizzle-kit migrate --config drizzle-dev.config.ts",
+    "db:prod:generate": "NODE_OPTIONS=\"--import tsx\" drizzle-kit generate --config drizzle-prod.config.ts",
+    "db:prod:migrate": "NODE_OPTIONS=\"--import tsx\" drizzle-kit migrate --config drizzle-prod.config.ts",
+    "db:studio": "drizzle-kit studio"
+  },
+  "nx": {
+    "targets": {
+      "build": {
+        "executor": "@nx/esbuild:esbuild",
+        "outputs": [
+          "{options.outputPath}"
+        ],
+        "options": {
+          "outputPath": "packages/schema/dist",
+          "main": "packages/schema/src/index.ts",
+          "tsConfig": "packages/schema/tsconfig.lib.json",
+          "format": [
+            "esm"
+          ],
+          "declarationRootDir": "packages/schema/src"
+        }
+      }
+    }
+  },
+  "dependencies": {
+    "@ajinomoto/config": "workspace:*",
+    "drizzle-orm": "^0.44.4",
+    "pg": "^8.16.3"
+  },
+  "devDependencies": {
+    "@types/pg": "^8.15.5",
+    "drizzle-kit": "^0.31.4",
+    "tsx": "^4.20.4"
+  }
+}
