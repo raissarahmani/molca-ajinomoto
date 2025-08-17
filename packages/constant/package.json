@@ -1,5 +1,5 @@
 {
-  "name": "@ajinomoto/event",
+  "name": "@ajinomoto/constant",
   "type": "module",
   "version": "0.0.1",
   "private": true,
@@ -23,13 +23,13 @@
           "{options.outputPath}"
         ],
         "options": {
-          "outputPath": "packages/event/dist",
-          "main": "packages/event/src/index.ts",
-          "tsConfig": "packages/event/tsconfig.lib.json",
+          "outputPath": "packages/constant/dist",
+          "main": "packages/constant/src/index.ts",
+          "tsConfig": "packages/constant/tsconfig.lib.json",
           "format": [
             "esm"
           ],
-          "declarationRootDir": "packages/event/src"
+          "declarationRootDir": "packages/constant/src"
         }
       }
     }

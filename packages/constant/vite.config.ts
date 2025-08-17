@@ -2,14 +2,14 @@ import { defineConfig } from "vite";
 
 export default defineConfig(() => ({
   root: __dirname,
-  cacheDir: "../../node_modules/.vite/packages/event",
+  cacheDir: "../../node_modules/.vite/packages/constant",
   plugins: [],
   // Uncomment this if you are using workers.
   // worker: {
   //  plugins: [ nxViteTsPaths() ],
   // },
   test: {
-    name: "@ajinomoto/event",
+    name: "@ajinomoto/constant",
     watch: false,
     globals: true,
     environment: "node",

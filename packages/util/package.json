@@ -34,5 +34,7 @@
       }
     }
   },
-  "dependencies": {}
+  "dependencies": {
+    "dayjs": "^1.11.13"
+  }
 }

@@ -18,9 +18,6 @@
       "path": "./packages/cassandra"
     },
     {
-      "path": "./packages/event"
-    },
-    {
       "path": "./packages/oee"
     },
     {
@@ -28,6 +25,9 @@
     },
     {
       "path": "./packages/util"
+    },
+    {
+      "path": "./packages/constant"
     }
   ],
   "files": []
