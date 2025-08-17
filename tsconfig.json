@@ -18,12 +18,6 @@
       "path": "./packages/cassandra"
     },
     {
-      "path": "./packages/oee"
-    },
-    {
-      "path": "./packages/queue"
-    },
-    {
       "path": "./packages/util"
     },
     {

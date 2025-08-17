@@ -12,6 +12,7 @@ const EnvSchema = z.object({
   PORT: z._default(z.coerce.number(), 5001),
   DATABASE_DEV_URL: z.url(),
   DATABASE_PROD_URL: z.url(),
+  DATABASE_LOGGING: z._default(z.coerce.boolean(), false),
   JWT_SECRET_KEY: z.string(),
   REFRESH_JWT_SECRET_KEY: z.string(),
   DEFAULT_PASSWORD: z._default(z.string(), "default-password"),
