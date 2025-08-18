@@ -22,6 +22,9 @@
     },
     {
       "path": "./packages/constant"
+    },
+    {
+      "path": "./packages/hono"
     }
   ],
   "files": []
