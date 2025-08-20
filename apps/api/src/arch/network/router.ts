@@ -1,10 +1,12 @@
+import { env } from "@ajinomoto/config";
 import { createFactory } from "@ajinomoto/hono";
+import { jwk } from "hono/jwk";
 
 import type { AppBindings } from "../interface/app-bindings";
 
 import db from "../drizzle/database";
 
-const factoryApp = createFactory<AppBindings>({
+const factoryAppPublic = createFactory<AppBindings>({
   initApp: async (app) => {
     app.use(async (c, next) => {
       c.set("db", db);
@@ -13,7 +15,21 @@ const factoryApp = createFactory<AppBindings>({
   },
 });
 
-export const createPublicApp = () => factoryApp.createApp();
-export const createProtectedApp = () => factoryApp.createApp();
+export const createPublicApp = () => factoryAppPublic.createApp();
 
-export default factoryApp;
+const factoryAppProtected = createFactory<AppBindings>({
+  initApp: async (app) => {
+    app.use(jwk({
+      jwks_uri: env.AUTH_SERVER_URL,
+    }));
+
+    app.use(async (c, next) => {
+      c.set("db", db);
+      await next();
+    });
+  },
+});
+
+export const createProtectedApp = () => factoryAppProtected.createApp();
+
+export default factoryAppPublic;

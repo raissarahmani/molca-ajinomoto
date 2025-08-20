@@ -21,6 +21,7 @@ const EnvSchema = z.object({
   CASSANDRA_LOCAL_DATA_CENTER: z.string(),
   CASSANDRA_USERNAME: z.string(),
   CASSANDRA_PASSWORD: z.string(),
+  CASSANDRA_KEYSPACE: z.string(),
   REDIS_HOST: z.string(),
   REDIS_PORT: z.coerce.number(),
   REDIS_USERNAME: z.string(),
@@ -29,6 +30,7 @@ const EnvSchema = z.object({
   SENTRY_DSN: z.string(),
   KAFKA_CONSUMER_GROUP_ID: z.string(),
   PASSWORD_SALT: z._default(z.coerce.number(), 10),
+  AUTH_SERVER_URL: z.string(),
 });
 
 export type env = z.infer<typeof EnvSchema>;

@@ -1,6 +1,6 @@
-import { createPublicApp } from "../../../arch/network/router.js";
+import { createProtectedApp } from "../../../arch/network/router.js";
 
-const app = createPublicApp();
+const app = createProtectedApp();
 
 app.get("/guideline/latest", async (c) => {
   const db = c.get("db");
