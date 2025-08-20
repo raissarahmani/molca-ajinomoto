@@ -23,6 +23,9 @@
           "{options.outputPath}"
         ],
         "options": {
+          "external": [
+            "@ajinomoto/config"
+          ],
           "outputPath": "packages/hono/dist",
           "main": "packages/hono/src/index.ts",
           "tsConfig": "packages/hono/tsconfig.lib.json",
@@ -34,7 +37,10 @@
       }
     }
   },
-  "dependencies": {
+  "peerDependencies": {
     "hono": "^4.9.2"
+  },
+  "dependencies": {
+    "@ajinomoto/config": "workspace:*"
   }
 }

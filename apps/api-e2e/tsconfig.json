@@ -1,0 +1,14 @@
+{
+  "extends": "../../tsconfig.base.json",
+  "compilerOptions": {
+    "noImplicitAny": false,
+    "noUnusedLocals": false,
+    "outDir": "out-tsc/@ajinomoto/api-e2e",
+    "esModuleInterop": true
+  },
+  "references": [],
+  "include": [
+    "jest.config.ts",
+    "src/**/*.ts"
+  ]
+}

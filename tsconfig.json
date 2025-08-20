@@ -25,6 +25,12 @@
     },
     {
       "path": "./packages/hono"
+    },
+    {
+      "path": "./apps/api-e2e"
+    },
+    {
+      "path": "./apps/api"
     }
   ],
   "files": []
