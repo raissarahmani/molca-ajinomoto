@@ -141,9 +141,15 @@ importers:
       '@ajinomoto/config':
         specifier: workspace:*
         version: link:../../packages/config
+      '@ajinomoto/drizzle':
+        specifier: workspace:*
+        version: link:../../packages/drizzle
       '@ajinomoto/hono':
         specifier: workspace:*
         version: link:../../packages/hono
+      '@ajinomoto/schema':
+        specifier: workspace:*
+        version: link:../../packages/schema
       '@hono/node-server':
         specifier: ^1.19.0
         version: 1.19.0(hono@4.9.2)

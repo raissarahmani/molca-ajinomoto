@@ -67,7 +67,9 @@
   },
   "dependencies": {
     "@ajinomoto/config": "workspace:*",
+    "@ajinomoto/drizzle": "workspace:*",
     "@ajinomoto/hono": "workspace:*",
+    "@ajinomoto/schema": "workspace:*",
     "@hono/node-server": "^1.19.0",
     "@hono/zod-validator": "^0.7.2",
     "hono": "^4.9.2"

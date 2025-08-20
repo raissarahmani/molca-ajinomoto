@@ -1,2 +1,1 @@
-export { default as db } from "./lib/drizzle.js";
-export * from "./lib/drizzle.js";
+export { default as Drizzle, type DrizzleClient } from "./lib/drizzle.js";

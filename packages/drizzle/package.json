@@ -29,6 +29,10 @@
           "format": [
             "esm"
           ],
+          "external": [
+            "@ajinomoto/config",
+            "@ajinomoto/schema"
+          ],
           "declarationRootDir": "packages/drizzle/src"
         }
       }

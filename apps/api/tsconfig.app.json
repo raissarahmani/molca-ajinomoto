@@ -10,7 +10,13 @@
   },
   "references": [
     {
+      "path": "../../packages/schema/tsconfig.lib.json"
+    },
+    {
       "path": "../../packages/hono/tsconfig.lib.json"
+    },
+    {
+      "path": "../../packages/drizzle/tsconfig.lib.json"
     },
     {
       "path": "../../packages/config/tsconfig.lib.json"
